@@ -1,0 +1,1 @@
+Podemos poner lo que se nos pareció complicado o algo que podríamos mejorar 
