@@ -17,3 +17,23 @@
 (9) JasonGerend, “NBTSTAT,” Microsoft Docs. [Online]. Available: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/nbtstat. [Accessed: 12-Mar-2022]. 
 
 (10) JasonGerend, “Netsh,” Microsoft Docs. [Online]. Available: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/netsh. [Accessed: 12-Mar-2022]. 
+
+(11) T. R. González, “¿Qué es el comando ping y cómo funciona?,” ComputerHoy, 21-May-2016. [Online]. Available: https://computerhoy.com/noticias/internet/que-es-comando-ping-como-funciona-42607#:~:text=La%20respuesta%20%22Tiempo%20de%20espera,tiempo%20predeterminado%20(1%20segundo). [Accessed: 12-Mar-2022]. 
+
+(12) “What is time-to-live (TTL)? | TTL definition - cloudflare.” [Online]. Available: https://www.cloudflare.com/es-es/learning/cdn/glossary/time-to-live-ttl/. [Accessed: 12-Mar-2022]. 
+
+(13) Linares, “Cómo entrar a tu router desde el móvil y configurarlo con 192.168.1.1 y otras maneras,” Xataka Android - Sistema operativo móviles Google, Play store, Apps, 31-Mar-2021. [Online]. Available: https://www.xatakandroid.com/tutoriales/como-entrar-a-tu-router-movil-configurarlo-192-168-1-1-otras-maneras#:~:text=La%20direcci%C3%B3n%20IP%20192.168.1.1,que%20quieres%20entrar%20y%20configurar. [Accessed: 12-Mar-2022]. 
+
+(14) E. Limones, “Enrutamiento Estático vs Dinámico,” OpenWebinars.net, 09-Sep-2021. [Online]. Available: https://openwebinars.net/blog/enrutamiento-estatico-vs-dinamico/. [Accessed: 12-Mar-2022]. 
+
+(15)
+
+(16) “Máscara de Red,” Cloud Computing | Adaptix Networks | Cómputo en la Nube, 13-Jan-2022. [Online]. Available: https://www.adaptixnetworks.com/mascara-de-red/. [Accessed: 12-Mar-2022]. 
+
+(17) “Puerta de Enlace,” Cloud Computing | Adaptix Networks | Cómputo en la Nube, 13-Jan-2022. [Online]. Available: https://www.adaptixnetworks.com/puerta-de-enlace/. [Accessed: 12-Mar-2022]. 
+
+(18) Interfaces de red TCP/IP. [Online]. Available: https://www.ibm.com/docs/es/aix/7.2?topic=protocol-tcpip-network-interfaces. [Accessed: 12-Mar-2022]. 
+
+(19) Deland-Han, “La Característica Métrica automática para rutas ipv4 - windows server,” La característica Métrica automática para rutas IPv4 - Windows Server | Microsoft Docs. [Online]. Available: https://docs.microsoft.com/es-es/troubleshoot/windows-server/networking/automatic-metric-for-ipv4-routes#:~:text=Una%20m%C3%A9trica%20es%20un%20valor,saltos%20o%20retraso%20de%20tiempo. [Accessed: 12-Mar-2022]. 
+
+(20) 100001543332907, “Detectar intrusos en mi computadora y conexiones sin autorizar,” NorfiPC, 17-Oct-2019. [Online]. Available: https://norfipc.com/articulos/intrusiones-red.html#:~:text=Direcci%C3%B3n%20Local%3A%20Nos%20indica%20la,dicha%20conexi%C3%B3n%20en%20cada%20momento. [Accessed: 12-Mar-2022]. 
