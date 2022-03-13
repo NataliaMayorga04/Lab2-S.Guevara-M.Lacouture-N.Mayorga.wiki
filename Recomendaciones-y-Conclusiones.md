@@ -6,3 +6,5 @@ Después de haber realizado la práctica del laboratorio comandos y redes, podem
 <br>
 
 **Conclusiones**
+
+Al finalizar este laboratorio, podemos concluir que si logramos cumplir con los objetivos principales planteados, ya que por medio de la investigación y análisis de los distintos comandos de red aprendimos sobre estos y su funcionamiento para el diagnóstico y administración de la red. Nos enteramos sobre la importancia de las direcciones físicas y lógicas, las tablas de enrutamiento guardadas en cada dispositivo, las rutas por las que pasan los paquetes de datos y conceptos como los "saltos", el direccionamiento dinámico, las máscaras de red entre otros. Logramos conocer un poco sobre los comandos más utilizados en Linux, sistema operativo con el que no estamos muy familiarizados pero que a través de este laboratorio pudimos conocer un poco más y expandir nuestro conocimiento en este tema.
