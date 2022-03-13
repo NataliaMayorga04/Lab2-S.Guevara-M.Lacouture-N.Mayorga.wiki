@@ -16,7 +16,7 @@ En ambiente Linux los comandos más utilizados para revisar la administración y
 
 7. **MTR** es un comando el cual permite al usuario ver los saltos que hace los routers para después aplicarle un ping a cada uno. Este comando se puede utilizar para determinar donde hay más tráfico de red. El comando es *My traceroute*. 
 
-8. **NSLOOKUP** este comando es una muy útil herramienta que nos sirve para saber la dirección IP del host a la que se quiere conectar. Para hacer esto se tiene que poner el DNS del sitio web. El comando es *nslookup www.google.com*(después del comando se coloca la URL a inspeccionar).
+8. **NSLOOKUP** este comando es una muy útil herramienta que nos sirve para saber la dirección IP del host a la que se quiere conectar. Para hacer esto se tiene que poner el DNS del sitio web. El comando es *nslookup www.google.com* (después del comando se coloca la URL a inspeccionar).
 
 9. **NMTUI-EDIT** es un comando que permite al usuario reconfigurar alguna de la tarjetas de red instaladas. 
 
