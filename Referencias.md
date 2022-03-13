@@ -28,7 +28,7 @@
 
 (15) E. Limones, “Enrutamiento Estático vs Dinámico,” OpenWebinars.net, 09-Sep-2021. [Online]. Available: https://openwebinars.net/blog/enrutamiento-estatico-vs-dinamico/. [Accessed: 12-Mar-2022]. 
 
-(16)
+(16) FaqSalex.info. [Online]. Available: https://faqsalex.info/programaci%C3%B3n/41332-conceptos-b%C3%A1sicos-de-redes-las-direcciones-de.html. [Accessed: 13-Mar-2022]. 
 
 (17) “Máscara de Red,” Cloud Computing | Adaptix Networks | Cómputo en la Nube, 13-Jan-2022. [Online]. Available: https://www.adaptixnetworks.com/mascara-de-red/. [Accessed: 12-Mar-2022]. 
 
