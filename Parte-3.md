@@ -2,7 +2,7 @@ En ambiente Linux los comandos más utilizados para revisar la administración y
 
 <br>
 
-1. **PING** se utiliza para saber si hay buena conexión, sea desde una red local o inalámbrica, el comando es ping google.com (después del comando se coloca la URL a inspeccionar), en la respuesta aparecerá la cantidad bytes, el servidor de donde está llegando la información, la dirección IP, el icmp_seq, TTL y el tiempo que demora.
+1. **PING** se utiliza para saber si hay buena conexión, sea desde una red local o inalámbrica, el comando es *ping google.com* (después del comando se coloca la URL a inspeccionar), en la respuesta aparecerá la cantidad bytes, el servidor de donde está llegando la información, la dirección IP, el icmp_seq, TTL y el tiempo que demora.
 
 2. **TRACEROUTE** es utilizado para saber los saltos que son necesarios para llegar del servidor o la nube al dispositivo, el comando es traceroute www.google.com (después del comando se coloca la URL a inspeccionar), en la respuesta aparecerán direcciones IP, el número máximo de saltos, la cantidad de byte packets y el tiempo. 
 
