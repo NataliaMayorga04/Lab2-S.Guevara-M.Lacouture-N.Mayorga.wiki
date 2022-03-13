@@ -27,7 +27,7 @@ En cuanto el direccionamiento dinámico, tambien conocido como enrutamiento, es 
 
 **Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.**
 
-En cuanto al destino de red es el conjunto de direcciones (o dirección) a las que se envía un paquete de datos. Existen tres clasificaciones de dirección: unicast (en la que se transmiten datos del emisor a un único receptor), multicast (en la que se envía un paquete de datos a un grupo de receptores) y broadcast (los datos se envían del emisor a todos los receptores) (16)
+En cuanto al destino de red es el conjunto de direcciones (o dirección) a las que se envía un paquete de datos. Existen tres clasificaciones de dirección: unicast (en la que se transmiten datos del emisor a un único receptor), multicast (en la que se envía un paquete de datos a un grupo de receptores) y broadcast (los datos se envían del emisor a todos los receptores). (16)
 
 Siguiendo con la máscara de red, la cual se entiende como una combinación de bits que delimitan una red de computadoras con el fin de indicar a los dispositivos que parte de la IP corresponde a la red y cual al host. De esta forma, un dispositivo podrá saber si debe enviar un paquete por dentro o por fuera de la red en la que se encuentra conectado. (17)
 
