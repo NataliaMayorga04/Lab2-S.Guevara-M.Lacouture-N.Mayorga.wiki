@@ -45,3 +45,5 @@
 (23) O. Espinosa, “En qué consiste el comando tracert o traceroute,” RedesZone, 21-Oct-2021. [Online]. Available: https://www.redeszone.net/tutoriales/internet/que-es-comando-tracert-traceroute/. [Accessed: 12-Mar-2022]. 
 
 (24) Linube, “Hacer Una Traza,” Linube, 27-Aug-2018. [Online]. Available: https://linube.com/ayuda/articulo/176/hacer-una-traza. [Accessed: 12-Mar-2022]. 
+
+(25) M. Garcia and N. *, “10 Comandos Linux para el Diagnostico de Red,” Nettix Perú, 17-Aug-2020. [Online]. Available: https://www.nettix.com.pe/documentacion/administracion/linux-administracion/10-comandos-linux-para-el-diagnostico-de-red/. [Accessed: 13-Mar-2022]. 
